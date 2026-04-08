@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlmodel
+google-genai
+python-dotenv
+psycopg2-binary
+pgvector
+mcp
+asyncpg
